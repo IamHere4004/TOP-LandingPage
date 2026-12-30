@@ -4,34 +4,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="header">
-      <h1>HeaderLogo</h1>
+    <header class="header spacingH">
+      <h1 id="logo">HeaderLogo</h1>
       <div class="header-links">
         <a href="#">header link one</a><a href="#">header link two</a
         ><a href="#">header link three</a>
       </div>
     </header>
     <main>
-      <div class="landingPage">
+      <div class="hero spacingH">
         <div class="right-contents">
-          <h1>This website is awesome</h1>
-          <p>
+          <h1 id="HeroText">
+            This website is <br />
+            awesome
+          </h1>
+          <p id="heroBody">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil,
             numquam quam ab aut, velit expedita quos, quidem ad provident sed
-            nisi magni? Porro deleniti totam veniam illo, asperiores eum
+            nisi magni? ;lPorro deleniti totam veniam illo, asperiores eum
             pariatur.
           </p>
-          <button class="cta-button"></button>
+          <button class="cta-button">Sign up</button>
         </div>
         <div class="left-contents">
-          <img src="1" alt="cta-image" />
+          <!-- <img src="1" alt="cta-image" width="100px" height="100px" /> -->
         </div>
       </div>
       <div class="information">
-        <h2>Some Random information</h2>
-        <section class="info-cards">
+        <h2 id="infoHeading">Some Random information</h2>
+        <section class="info-cards spacingH">
           <div class="card-contents">
             <div class="card-img"></div>
             <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
@@ -51,7 +55,7 @@
         </section>
       </div>
       <div class="testominals">
-        <p>
+        <p id="quote">
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam,
           consectetur dignissimos magnam omnis amet blanditiis quidem voluptatum
           earum minima quo, dolore assumenda pariatur, eligendi mollitia
