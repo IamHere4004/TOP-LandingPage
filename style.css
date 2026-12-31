@@ -10,7 +10,6 @@ a:active {
 .spacingH {
   margin-left: 24px;
   margin-right: 24px;
-  margin-top: 12px;
 }
 .header {
   display: flex;
@@ -65,6 +64,12 @@ a:active {
 .cta {
   background-color: #3882f6;
 }
+.outlined {
+  border-width: 2px;
+  border-color: #ffffff;
+  border-radius: 12px;
+  border-style: solid;
+}
 .information {
   padding: 24px;
   display: flex;
@@ -72,7 +77,6 @@ a:active {
   justify-content: center;
   align-items: center;
   background-color: white;
-  height: 200px;
 }
 #infoHeading {
   font-size: 36px;
@@ -80,10 +84,67 @@ a:active {
   font-weight: 900;
 }
 
-#quote {
+.info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.card-contents {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.card-img {
+  width: 100px;
+  height: 100px;
+  border-width: 2;
+  border-color: blue;
+  border-style: solid;
+  border-radius: 12px;
+}
+.card-img + p {
+  text-align: center;
+}
+.testominals {
   background-color: #e5e7eb;
-  font-size: 36px;
+}
+.testo-contents {
+  padding: 58px;
+}
+#quote {
+  font-size: 24px;
   color: #1f2937;
   font-weight: 300;
   font-style: italic;
+  text-align: center;
+}
+.author {
+  text-align: end;
+}
+.cta {
+  background-color: #fff;
+  padding: 48px;
+}
+.cta-contents {
+  background-color: #3882f6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 24px;
+
+  padding: 48px;
+  border-radius: 24px;
+}
+.cta-text h3,
+.cta-text p,
+.footer p {
+  display: inline;
+  color: white;
+}
+.footer {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
 }
